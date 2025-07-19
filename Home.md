@@ -17,4 +17,12 @@ segfaults.
 There are also a few external projects; for instance, **rubio** is probably one of
 the more well-known ones and it can be found here, including screenshots:
 
+(1) The rubio-radio, implemented largely by kojix2 and Andy Maleh:
+
 https://github.com/kojix2/rubio-radio
+
+(2) A "prototypic" simple-calculator in LibUI (not fully finished yet) by shevy, via the
+(yet-to-be-released) widgets project (which includes LibUI) - not very pretty, but the 
+code is very simple and it works on windows too \o/:
+
+https://i.imgur.com/HmIqGiN.png
