@@ -31,3 +31,7 @@ Also consider having a look as to kojix2' crystal-wrapper for LibUI, which inclu
 slightly more sophisticated API:
 
 https://github.com/kojix2/uing
+
+More internal Links to the wikie:
+
+https://github.com/kojix2/LibUI/wiki/Use-cases-for-LibUI-and-the-Ruby-bindings-to-it
