@@ -11,7 +11,7 @@ https://github.com/kojix2/LibUI/wiki
 And, of course in the two example-directories (example/ by koji2 and example2/ by
 shevy). There are also various external projects; the most well-known is probably
 Andy's glimmer-libui-dsl, which has many examples and screenshots too, and can
-be found at https://github.com/AndyObtiva/glimmer-dsl-libui).
+be found at https://github.com/AndyObtiva/glimmer-dsl-libui.
 
 Having said that, let's look at the main question asked here: what are the use
 cases for LibUI that may not be instantly obvious?
