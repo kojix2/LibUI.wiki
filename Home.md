@@ -26,3 +26,8 @@ https://github.com/kojix2/rubio-radio
 code is very simple and it works on windows too \o/:
 
 https://i.imgur.com/HmIqGiN.png
+
+Also consider having a look as to kojix2' crystal-wrapper for LibUI, which includes a
+slightly more sophisticated API:
+
+https://github.com/kojix2/uing
